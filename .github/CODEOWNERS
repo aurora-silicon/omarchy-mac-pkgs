@@ -1,1 +1,8 @@
-* @maralcbr @scottjones
+# One approval from any owner listed on the last matching line satisfies code-owner review.
+* @aurora-silicon/omarchy @aurora-silicon/core
+
+# Workflows, signing keys and release configuration (and this file) need Core or an Owner.
+/.github/ @aurora-silicon/core @RyanTheTide @DjDeveloperr
+/tools/acceptance/keys/ @aurora-silicon/core @RyanTheTide @DjDeveloperr
+/tools/release/ @aurora-silicon/core @RyanTheTide @DjDeveloperr
+/omarchy-mac/share/omarchy-platform/keyrings @aurora-silicon/core @RyanTheTide @DjDeveloperr
